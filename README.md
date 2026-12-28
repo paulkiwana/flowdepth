@@ -110,6 +110,20 @@ in Settings → Network. Three modes are available:
 
 ## Installation
 
+### Render web preview
+
+The desktop application is not a browser application. This repository also
+includes a lightweight browser preview that can be deployed to Render without
+changing the native desktop binary.
+
+1. Push this branch to GitHub.
+2. In Render, select **New > Blueprint** and point it at this repository.
+3. Render will use `render.yaml` to build and start `flowsurface-web`.
+
+The deployed service exposes `/healthz` and `/api/status`. The preview uses
+public Binance ticker data in the browser and does not require exchange
+credentials.
+
 ### Prebuilt beta packages
 
 Follow the [quick-start download steps](#download). Packages contain the application binary and the assets needed by that platform.
