@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#090d12">
+    <meta name="description" content="Flowdepth crypto market overview">
+    <title>Flowdepth</title>
+    <link rel="stylesheet" href="/assets/app.css">
+  </head>
+  <body>
+    <header class="topbar">
+      <a class="brand" href="/" aria-label="Flowdepth home">
+        <span class="brand-mark">F</span>
+        <span>FLOWDEPTH</span>
+      </a>
+      <nav aria-label="Primary navigation">
+        <a class="active" href="/">Overview</a>
+        <a href="#markets">Markets</a>
+        <a href="#analytics">Analytics</a>
+      </nav>
+      <span class="status"><i></i> Live preview</span>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div>
+          <p class="eyebrow">CRYPTO MARKET TERMINAL</p>
+          <h1>Market depth,<br><em>below the surface.</em></h1>
+          <p class="lede">A browser preview of the Flowdepth experience with live public market prices.</p>
+        </div>
+        <div class="hero-chart" aria-label="Bitcoin price trend illustration">
+          <div class="chart-grid"></div>
+          <svg viewBox="0 0 560 220" role="img" aria-label="Decorative price chart">
+            <defs>
+              <linearGradient id="area" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0%" stop-color="#7dd3a7" stop-opacity=".32"/>
+                <stop offset="100%" stop-color="#7dd3a7" stop-opacity="0"/>
+              </linearGradient>
+            </defs>
+            <path class="chart-area" d="M0 170 C40 160 55 175 90 145 S145 125 175 137 S225 95 260 108 S310 72 348 88 S400 45 440 62 S500 30 560 38 L560 220 L0 220 Z"/>
+            <path class="chart-line" d="M0 170 C40 160 55 175 90 145 S145 125 175 137 S225 95 260 108 S310 72 348 88 S400 45 440 62 S500 30 560 38"/>
+          </svg>
+        </div>
+      </section>
+
+      <section id="markets" class="market-section">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">MARKETS</p>
+            <h2>Top instruments</h2>
+          </div>
+          <p id="updated" class="updated">Connecting...</p>
+        </div>
+        <div class="market-grid" id="market-grid">
+          <article class="market-card" data-symbol="BTCUSDT">
+            <div class="card-top"><span class="coin btc">₿</span><span>BTC / USDT</span></div>
+            <strong class="price">—</strong>
+            <span class="change">Loading</span>
+          </article>
+          <article class="market-card" data-symbol="ETHUSDT">
+            <div class="card-top"><span class="coin eth">◆</span><span>ETH / USDT</span></div>
+            <strong class="price">—</strong>
+            <span class="change">Loading</span>
+          </article>
+          <article class="market-card" data-symbol="SOLUSDT">
+            <div class="card-top"><span class="coin sol">S</span><span>SOL / USDT</span></div>
+            <strong class="price">—</strong>
+            <span class="change">Loading</span>
+          </article>
+        </div>
+      </section>
+
+      <section id="analytics" class="analytics">
+        <article>
+          <p class="eyebrow">ORDER FLOW</p>
+          <h3>See intent, not noise.</h3>
+          <p>Footprints, liquidity, and aggressive volume designed to reveal market pressure.</p>
+        </article>
+        <article>
+          <p class="eyebrow">OPTIONS</p>
+          <h3>Read the convexity.</h3>
+          <p>GEX profiles and observed maker flow across the crypto options landscape.</p>
+        </article>
+        <article>
+          <p class="eyebrow">RESILIENT</p>
+          <h3>Built to recover.</h3>
+          <p>Persistent caching and gap-aware market data keep sessions useful through interruptions.</p>
+        </article>
+      </section>
+    </main>
+
+    <footer>
+      <span>FLOWDEPTH</span>
+      <span>Public market data preview</span>
+    </footer>
+    <script src="/assets/app.js"></script>
+  </body>
+</html>
